@@ -1,5 +1,3 @@
-> 自动同步自 [源码 `895eb4d660ad`](https://github.com/wzf2000/MarkBridge/blob/895eb4d660adb291bde2d5b930b9a8ced36a9022/CHANGELOG.md)；请在仓库修改本文。
-
 # Changelog
 
 版本按时间倒序排列。公开发布前保持候选标记；本文件不代替 GitHub Release。
@@ -168,3 +166,7 @@
 ## 0.1.0–0.3.0 — 早期原型
 
 - 隔离转换内核、编辑闭环及双格式修订恢复。
+
+
+---
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/a1f4ae1d705dfc0c7a64419de349a020d91261b9/CHANGELOG.md)

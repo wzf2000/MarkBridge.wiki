@@ -1,16 +1,41 @@
-# MarkBridge 使用文档
+# MarkBridge 使用手册
 
-本 Wiki 由仓库文档自动生成，介绍 `main` 的当前行为，可能包含尚未发布的变更。安装已发布版本时，请以该版本 Release 中固定源码提交的文档为准。
+用 Markdown 写作，也能在 WordPress 可视化编辑器中继续修改。保存时，MarkBridge 会一起保存 Markdown 原文和对应区块。
 
-**[开始第一篇文章：上传 Markdown](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)**
+**适用版本：MarkBridge 1.2.0。** 本手册介绍该版本的安装、写作和维护方法。历史变化见更新记录；手册随 main 更新，若安装较旧版本，请阅读该 Release 对应的文档。
 
-已经完成安装的作者可从入门指南开始；管理员先阅读安装与升级。
+## 从哪里开始
 
-- [第一次使用：上传 Markdown 新建文章](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)
+| 你想做什么 | 从这里开始 |
+| --- | --- |
+| 站点已安装好，开始第一篇文章 | [快速开始：上传 Markdown](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started) |
+| 修改已有文章，添加公式、任务列表或脚注 | [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage) |
+| 找不到按钮、无法保存或遇到冲突 | [常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting) |
+| 在自己的站点安装或升级 | [安装与升级](https://github.com/wzf2000/MarkBridge/wiki/Installation) |
+
+作者无需构建插件或管理服务器。管理员可上传正式发行 ZIP 安装插件，但当前版本还需要单独配置 Linux 转换运行环境；尚不是仅上传 ZIP 就完成的安装。
+
+## 手册目录
+
+### 开始使用
+
+- [快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)
+- [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage)
+
+### 遇到问题
+
+- [常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting)
+
+### 管理站点
+
 - [安装与升级](https://github.com/wzf2000/MarkBridge/wiki/Installation)
-- [内容编辑指南](https://github.com/wzf2000/MarkBridge/wiki/Usage)
-- [导入与保存常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting)
-- [图片表情数据包](https://github.com/wzf2000/MarkBridge/wiki/Emoji-Packs)
+- [服务器配置](https://github.com/wzf2000/MarkBridge/wiki/Runtime)
+- [图片表情](https://github.com/wzf2000/MarkBridge/wiki/Emoji-Packs)
+
+### 版本信息
+
 - [更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)
 
-[下载与版本说明](https://github.com/wzf2000/MarkBridge/releases) · [本次源码 `895eb4d660ad`](https://github.com/wzf2000/MarkBridge/tree/895eb4d660adb291bde2d5b930b9a8ced36a9022) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/895eb4d660adb291bde2d5b930b9a8ced36a9022/docs/VALIDATION.md)
+[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/a1f4ae1d705dfc0c7a64419de349a020d91261b9/docs/VALIDATION.md)
+
+文档由仓库同步；[对应源码 `a1f4ae1d705d`](https://github.com/wzf2000/MarkBridge/tree/a1f4ae1d705dfc0c7a64419de349a020d91261b9)。
