@@ -1,12 +1,14 @@
 {
   "schema": 1,
-  "source_sha": "f60160666a7392b3c9bdf71128fcf20208d659bb",
+  "source_sha": "895eb4d660adb291bde2d5b930b9a8ced36a9022",
   "files": {
-    "Installation.md": "48012a9c6aed24394787499c2f06dbe2b6811e4fd6187cb283d0e649afd71319",
-    "Usage.md": "aeac1d48e3460a250c36951c6b91ccedfaa80077ba8d3e8d429cc19a7354c467",
-    "Emoji-Packs.md": "1d652dd04fee76f3813e08f87c249e081c74a9d51df97c6f18492316ea06ecdf",
-    "Changelog.md": "7ecf9cb8930140f3f77b7bde534fa884a9ed31fc246cf55426c4ca7bc905d1f6",
-    "Home.md": "afb2835fd5c6585eb09ae1941d790b7e43594c521d5049ae84d0249739a2fdf0",
-    "_Sidebar.md": "15f7eaaf1dbe37620313ce8771ff2cee89f1aea497952cd03c1606d64001398a"
+    "Getting-Started.md": "b8c298dc710919c65bd439028d54f7c43b77020f5bc7626a82ce96d74dc3fc2c",
+    "Installation.md": "904a8e1e4d52de3fca0ba343eb2407d90133f8ac2dbcd16968e5487bc7a314fe",
+    "Usage.md": "4be434cbad1f0fdffacbf18f5052919a3f0c298d310576002bc5f94b0512a386",
+    "Troubleshooting.md": "7a725b14d97026256307b2b66cb286119d5aceae0e531ad0cb8951a0dba3460c",
+    "Emoji-Packs.md": "dde42a8aaa6f572eec6dda24450b1ccd153a52cd8642e3145561fc56795cb2b6",
+    "Changelog.md": "e677448cefea3d7235e93173d09dfcac2726ae467c3c734f09a888ea7445d961",
+    "Home.md": "bca20e24bca3331787d086e0fb788510a8c095e2bb06b7772dbe8481475cf9fd",
+    "_Sidebar.md": "b95646e5c6d51625c34accb2f25c48c77476283d20d7c3f6d3c4c8b9c56349af"
   }
 }

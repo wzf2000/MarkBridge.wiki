@@ -1,4 +1,4 @@
-> 自动同步自 [源码 `f60160666a73`](https://github.com/wzf2000/MarkBridge/blob/f60160666a7392b3c9bdf71128fcf20208d659bb/docs/INSTALL.md)；请在仓库修改本文。
+> 自动同步自 [源码 `895eb4d660ad`](https://github.com/wzf2000/MarkBridge/blob/895eb4d660adb291bde2d5b930b9a8ced36a9022/docs/INSTALL.md)；请在仓库修改本文。
 
 # 安装与升级
 
