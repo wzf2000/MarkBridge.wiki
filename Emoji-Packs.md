@@ -1,6 +1,6 @@
 # 图片表情
 
-本文适用于 MarkBridge **1.3.0**，供想添加图片表情的站点管理员使用。默认使用 Unicode 表情，无需安装数据包；图片包是可选资源，不影响 Markdown 日常编辑。
+本文适用于 MarkBridge **1.4.0**，供想添加图片表情的站点管理员使用。默认使用 Unicode 表情，无需安装数据包；图片包是可选资源，不影响 Markdown 日常编辑。
 
 ## 导入并启用图片包
 
@@ -60,4 +60,4 @@ python3 scripts/example_emoji_pack.py /tmp/synthetic-smile.zip
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/EMOJI-PACKS.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/2113d70d24a8c9f23e1dc14f467dd07a54b4b485/docs/EMOJI-PACKS.md)

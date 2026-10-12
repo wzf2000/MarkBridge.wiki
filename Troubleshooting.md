@@ -1,6 +1,6 @@
 # 常见问题
 
-本文适用于 MarkBridge **1.3.0**。第一次导入请先看[快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)。遇到错误时，先复制未保存的正文；不要立即刷新或关闭窗口。MarkBridge 的校验错误会阻止保存，处理后需要重新预览或再次保存。
+本文适用于 MarkBridge **1.4.0**。第一次导入请先看[快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)。遇到错误时，先复制未保存的正文；不要立即刷新或关闭窗口。MarkBridge 的校验错误会阻止保存，处理后需要重新预览或再次保存。
 
 ## 入口与导入
 
@@ -121,4 +121,4 @@ Node 不是后台自动安装的组件。管理员需先准备匹配版本的私
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/TROUBLESHOOTING.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/2113d70d24a8c9f23e1dc14f467dd07a54b4b485/docs/TROUBLESHOOTING.md)
