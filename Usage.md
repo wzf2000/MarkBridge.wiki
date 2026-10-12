@@ -22,11 +22,13 @@
 3. 点击 WordPress 的 **保存草稿／更新／发布**，等待成功提示。
 4. 需要核对原文时，打开底部 **Markdown 编辑 / 上传**；需要核对页面时，使用 WordPress 预览或 **查看文章**。
 
-![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/cbf050cbe6b0d489196017eaaf090ceab8a0173e/docs/assets/user-guide/04-block-editor.png)
+![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/assets/user-guide/04-block-editor.png)
 
 普通 Markdown 托管文章使用原生按钮保存时，服务器把区块转换回 Markdown，验证可安全往返后，将两份正文和本次原生字段修改一起保存。底部 **查看差异与预览** 是可选检查入口。后台自动保存仍关闭，请主动保存。
 
-遇到无法转换的区块或样式、权限或发布条件不满足、版本冲突时，会显示错误并保留当前编辑内容。先复制重要修改，再处理错误或核对服务器最新版，不要直接刷新丢弃草稿。普通非托管文章的原生流程不受影响。
+托管编辑器的 **转换支持与当前内容** 面板会列出常见支持区块，并提示当前文章中尚不支持转换的区块。可展开面板并点 **检查当前区块转换**，在浏览器中检查当前内容能否往返为 Markdown。检查只读取当前区块，不改写输入；区块类型受支持不代表其所有样式和属性都能保留。最终保存时服务器仍会重新转换和校验，浏览器检查通过不保证服务器一定接受。
+
+遇到无法转换的区块或样式、权限或发布条件不满足、版本冲突时，会显示错误并保留当前编辑内容。转换错误会在能够可靠定位时标出 Markdown 行、区块路径或属性，并给出检查方向；不能确认的位置会省略，不会用猜测的行号代替。先复制重要修改或下载 Markdown 候选，再按提示检查格式和属性，修正后重新预览或保存；版本冲突则核对服务器最新版。不要直接刷新丢弃草稿。普通非托管文章的原生流程不受影响。
 
 ### 改 Markdown 或上传新版文件
 
@@ -37,7 +39,7 @@
 3. 点击 **查看差异与预览**，核对新增、删除和排版结果。
 4. 确认后点击对应的 **确认保存草稿／确认提交审核／确认公开发布／确认私密发布**。
 
-![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/cbf050cbe6b0d489196017eaaf090ceab8a0173e/docs/assets/user-guide/03-preview.png)
+![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/assets/user-guide/03-preview.png)
 
 图中为首次导入示例；已有文章会比较当前已保存内容与本次候选。上传、预览均不会保存；预览后再改标题、正文或状态，需要重新预览。重新上传会替换窗口中的候选正文，保存前请检查差异；不要通过 **上传新文档** 重建同一篇文章。
 
@@ -84,7 +86,7 @@
 2. 修改源码，选择 **应用公式**；取消或 Esc 保留原值。
 3. 使用文章保存按钮保存。文件来源文章仍需预览并确认写回。
 
-![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/cbf050cbe6b0d489196017eaaf090ceab8a0173e/docs/assets/user-guide/06-inline-math.png)
+![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/assets/user-guide/06-inline-math.png)
 
 保存成功后，排版公式与 Markdown 中的 TeX 一起保存。
 
@@ -153,7 +155,7 @@
 - [x] 完成草稿
 ```
 
-![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/cbf050cbe6b0d489196017eaaf090ceab8a0173e/docs/assets/user-guide/07-task-footnotes.png)
+![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/assets/user-guide/07-task-footnotes.png)
 
 保存后，Markdown 与区块会保留任务状态。读者能在前台看到完成状态，复选框只读；更改任务请回后台编辑。
 
@@ -233,4 +235,4 @@
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/cbf050cbe6b0d489196017eaaf090ceab8a0173e/docs/USAGE.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/edd325e2132f97b030d44dd0da004f33f87eefb1/docs/USAGE.md)
