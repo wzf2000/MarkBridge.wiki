@@ -4,6 +4,7 @@
 
 - [快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)
 - [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage)
+- [教学内容](https://github.com/wzf2000/MarkBridge/wiki/Teaching)
 
 ### 遇到问题
 

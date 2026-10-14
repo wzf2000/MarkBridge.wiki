@@ -2,7 +2,7 @@
 
 用 Markdown 写作，也能在 WordPress 可视化编辑器中继续修改。保存时，MarkBridge 会一起保存 Markdown 原文和对应区块。
 
-**适用版本：MarkBridge 1.4.0。** 本手册介绍该版本的安装、写作和维护方法。历史变化见更新记录；手册随 main 更新，若安装较旧版本，请阅读该 Release 对应的文档。
+**适用版本：MarkBridge 2.0.0。** 本手册介绍该版本的安装、写作和维护方法。历史变化见更新记录；手册随 main 更新，若安装较旧版本，请阅读该 Release 对应的文档。
 
 ## 从哪里开始
 
@@ -21,6 +21,7 @@
 
 - [快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)
 - [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage)
+- [教学内容](https://github.com/wzf2000/MarkBridge/wiki/Teaching)
 
 ### 遇到问题
 
@@ -36,6 +37,6 @@
 
 - [更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)
 
-[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/2113d70d24a8c9f23e1dc14f467dd07a54b4b485/docs/VALIDATION.md)
+[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/VALIDATION.md)
 
-文档由仓库同步；[对应源码 `2113d70d24a8`](https://github.com/wzf2000/MarkBridge/tree/2113d70d24a8c9f23e1dc14f467dd07a54b4b485)。
+文档由仓库同步；[对应源码 `b0392b202fa8`](https://github.com/wzf2000/MarkBridge/tree/b0392b202fa87b324b05ac4afd7c0529d5b76110)。
