@@ -1,6 +1,6 @@
 # 教学内容
 
-本文面向作者；扩展开发者另见[教学扩展接口](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/TEACHING-EXTENSIONS.md)。本文适用于 MarkBridge 2.0.0，其他版本的功能以对应 Release 文档为准。Markdown 与可视化编辑器仍维护同一份配对正文，阅读进度、播放状态和运行结果不写回文章。
+本文面向作者；扩展开发者另见[教学扩展接口](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/TEACHING-EXTENSIONS.md)。本文适用于 MarkBridge 2.0.1，其他版本的功能以对应 Release 文档为准。Markdown 与可视化编辑器仍维护同一份配对正文，阅读进度、播放状态和运行结果不写回文章。
 
 ## 先组织题意与解释
 
@@ -78,7 +78,7 @@ if (index < array.length) {
 
 ## 切换同一题目的不同代码版本
 
-实际验收方法和范围见[验证范围](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/VALIDATION.md)。在区块插入器选择“多语言代码页签”，分别添加各版本的语言、可选标题与原代码。可以使用不同程序语言，也可以用同语言的两个实现；标题为空时使用语言名称或“代码”。这与前面的左右代码差异对照是不同用途，页签不会判断算法等价，也不会执行代码。
+实际验收方法和范围见[验证范围](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/VALIDATION.md)。在区块插入器选择“多语言代码页签”，分别添加各版本的语言、可选标题与原代码。可以使用不同程序语言，也可以用同语言的两个实现；标题为空时使用语言名称或“代码”。这与前面的左右代码差异对照是不同用途，页签不会判断算法等价，也不会执行代码。
 
 作者可添加、删除、调整顺序并明确选择默认版本。删除默认版本前须先选择另一个默认；只剩一版时删除整个代码组。组和各版本的稳定 ID 要在文章内唯一，改标题或移动顺序时保留 ID。使用“复制代码组”会生成全部新 ID；核心编辑器直接重复组可能仍保留原 ID，保存时会明确拒绝冲突。
 
@@ -139,8 +139,12 @@ JSON 与围栏的顺序一一对应；不要在组内增加解释段落，解释
 
 主插件提供通用教学结构和基本展示，特定课程、算法及执行资源由独立扩展提供。主题可通过 `window.MarkBridgeTeaching.revealTarget(target)` 同步展开目标，监听 document 的 `mbb:teaching-change` 更新可见目录；history 自动定位可先检查 `hasCurrentHistoryView()`，避免覆盖用户保存的收起视图。只对展示控件使用 `data-mbb-generated`，不要给隐藏的作者正文加该标记；目录及段落身份应排除临时输出，继续索引隐藏正文。
 
-> [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage) · [工作原理](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/ARCHITECTURE.md) · [文档首页](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/index.md)
+2.0.1 增加阶段导航吸附：到达视口顶部后固定，离开所属阶段组时随正文移出；手机上仍保留阶段选择与前后导航，英文模式按钮可自然换行，打印和无 JavaScript 时按完整静态正文阅读。折叠未指定展开状态时关闭，作者明确配置的 `open:true` 仍展开；全文模式、深链接和读者操作可以临时展开，不改写作者配置。
+
+主题可在固定或吸附顶栏上添加 `data-mbb-teaching-sticky-obstruction`，插件会与 WordPress 管理栏一起测量当前顶部遮挡。也可在文章容器设置 `--mbb-teaching-sticky-offset`（CSS 长度，表示顶部总留白）；实际偏移取此值与测量值的较大者。`--mbb-teaching-sticky-background` 控制导航栏的不透明背景。插件按导航栏实际高度为组内锚点留白；主题若覆盖 `scroll-margin-top`，应保留 `--mbb-teaching-effective-offset` 和 `--mbb-teaching-controls-height` 的空间。导航栏祖先应避免 `overflow:auto/hidden/scroll`，可用 `overflow:clip` 限制横向溢出而不创建新的滚动容器。
+
+> [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage) · [工作原理](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/ARCHITECTURE.md) · [文档首页](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/index.md)
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/TEACHING.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/TEACHING.md)

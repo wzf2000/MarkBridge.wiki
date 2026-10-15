@@ -1,6 +1,6 @@
 # 编辑与发布
 
-本文适用于 MarkBridge **2.0.0**。先学习已有文章的日常保存，再按需要使用公式、任务列表和脚注；最后介绍冲突处理与历史恢复。第一次创建文章请先看带截图的[快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)，遇到错误请查[常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting)，版本变化见[更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)。
+本文适用于 MarkBridge **2.0.1**。先学习已有文章的日常保存，再按需要使用公式、任务列表和脚注；最后介绍冲突处理与历史恢复。第一次创建文章请先看带截图的[快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)，遇到错误请查[常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting)，版本变化见[更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)。
 
 ## 选择本次编辑方式
 
@@ -22,7 +22,7 @@
 3. 点击 WordPress 的 **保存草稿／更新／发布**，等待成功提示。
 4. 需要核对原文时，打开底部 **Markdown 编辑 / 上传**；需要核对页面时，使用 WordPress 预览或 **查看文章**。
 
-![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/assets/user-guide/04-block-editor.png)
+![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/assets/user-guide/04-block-editor.png)
 
 普通 Markdown 托管文章使用原生按钮保存时，服务器把区块转换回 Markdown，验证可安全往返后，将两份正文和本次原生字段修改一起保存。底部 **查看差异** 是可选检查入口；导出、历史恢复和转换检查位于 **更多**。后台自动保存仍关闭，请主动保存。
 
@@ -39,7 +39,7 @@
 3. 点击 **查看差异与预览**，校验后会显示正文预览；通过窗口顶部 **源稿与差异** 和 **正文预览** 切换，核对新增、删除和排版结果。
 4. 确认后点击对应的 **确认保存草稿／确认提交审核／确认公开发布／确认私密发布**。
 
-![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/assets/user-guide/03-preview.png)
+![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/assets/user-guide/03-preview.png)
 
 图中为首次导入示例，当前界面的按钮位置可能不同；已有文章会比较当前已保存内容与本次候选。窗口底部持续提供状态与确认按钮，未通过预览不能保存。没有元数据提案时，相关高级区域默认折叠。上传、预览均不会保存；预览后再改标题、正文或状态，需要重新预览。重新上传会替换窗口中的候选正文，保存前请检查差异；不要通过 **上传新文档** 重建同一篇文章。
 
@@ -80,7 +80,7 @@
 
 MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按钮；它们继续保留原生区块身份。详情标题使用单行纯文字，内部可放已有支持的段落、列表、公式、代码和图片。按钮文字支持有限文字格式，自定义样式、互斥详情分组和动作按钮超出往返范围时会拒绝保存。
 
-安装兼容的受信静态扩展后，也可以插入其登记区块。参数 JSON 是候选输入，须明确应用或撤销；无效或未应用输入会阻止保存。缺包或版本不符保留已有配置与内容，提示先恢复兼容扩展，不能自动删除区块。Markdown 表达和具体限制见[原生区块与静态适配接口](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/BLOCK-ADAPTERS.md)。实际验收范围见[验证说明](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/VALIDATION.md)。
+安装兼容的受信静态扩展后，也可以插入其登记区块。参数 JSON 是候选输入，须明确应用或撤销；无效或未应用输入会阻止保存。缺包或版本不符保留已有配置与内容，提示先恢复兼容扩展，不能自动删除区块。Markdown 表达和具体限制见[原生区块与静态适配接口](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/BLOCK-ADAPTERS.md)。实际验收范围见[验证说明](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/VALIDATION.md)。
 
 ## 公式
 
@@ -92,7 +92,7 @@ MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按�
 2. 修改源码，选择 **应用公式**；取消或 Esc 保留原值。
 3. 使用文章保存按钮保存。文件来源文章仍需预览并确认写回。
 
-![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/assets/user-guide/06-inline-math.png)
+![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/assets/user-guide/06-inline-math.png)
 
 保存成功后，排版公式与 Markdown 中的 TeX 一起保存。
 
@@ -161,7 +161,7 @@ MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按�
 - [x] 完成草稿
 ```
 
-![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/assets/user-guide/07-task-footnotes.png)
+![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/assets/user-guide/07-task-footnotes.png)
 
 保存后，Markdown 与区块会保留任务状态。读者能在前台看到完成状态，复选框只读；更改任务请回后台编辑。
 
@@ -238,7 +238,7 @@ MarkBridge 提供折叠内容、单篇阶段阅读与正文代码对照。先写
 
 最多保留 8 条、合计 1 MiB，每条完整 JSON 不超过 256 KiB，7 天到期。容量不足、网络校验失败或服务器版本变化时不会冒称备份成功，可用 **下载当前未保存候选** 先保留。登录校验过期时暂停恢复，刷新或重新登录后重新校验；实际权限撤销会拒绝目标文章的恢复。缺少可靠多标签存储锁的浏览器停用此功能，正常编辑仍可使用。
 
-成功保存后只清理已保存的本标签候选，保存期间继续输入的内容仍须保留。普通新文章采用 WordPress 原生保存后仍是普通文章；如要把剩余本地候选导入 MarkBridge，确认会创建新的托管草稿。点击 **清除此账号的本地候选** 会清除并停用这个账号的本地记录；隐私模式、浏览器清理和到期均可能移除它们。实际支持范围和验收边界见[验证说明](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/VALIDATION.md)。
+成功保存后只清理已保存的本标签候选，保存期间继续输入的内容仍须保留。普通新文章采用 WordPress 原生保存后仍是普通文章；如要把剩余本地候选导入 MarkBridge，确认会创建新的托管草稿。点击 **清除此账号的本地候选** 会清除并停用这个账号的本地记录；隐私模式、浏览器清理和到期均可能移除它们。实际支持范围和验收边界见[验证说明](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/VALIDATION.md)。
 
 ## Markdown 头部元数据
 
@@ -339,4 +339,4 @@ ZIP 使用与资源导入相同的图片类型及容量边界：最多 32 张受
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/b0392b202fa87b324b05ac4afd7c0529d5b76110/docs/USAGE.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/5c61d1b83ae8a9a0b00260776c49106a15765238/docs/USAGE.md)
