@@ -22,7 +22,7 @@ Node 路径始终先取 `MARKBRIDGE_RUNTIME` 常量，再取新对象的 `runtim
 define('MARKBRIDGE_CONVERTER_BACKEND', 'php');
 ```
 
-也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/0995488a7a63470e475cafbe45f985f30afb4a26/docs/VALIDATION.md)。
+也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/10f294fa2fb8b5db0bd7d39b4f4ab27bdc03c144/docs/VALIDATION.md)。
 
 PHP 的源、规范源与区块分别最多 256 KiB，节点最多 10,000、深度最多 32。危险链接、重复 HTML 属性、可能丢失替代文字的图片与不支持结构拒绝，不降级或自动切换。仅明确的完整历史表示可恢复原快照；编辑后的区块仍必须独立反转。当前文章通过不等于所有旧修订、raw HTML 和第三方区块都兼容。
 
@@ -129,4 +129,4 @@ MARKBRIDGE_TEST_RUNTIME=/srv/markbridge-runtime-v1 npm test
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/0995488a7a63470e475cafbe45f985f30afb4a26/docs/RUNTIME.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/10f294fa2fb8b5db0bd7d39b4f4ab27bdc03c144/docs/RUNTIME.md)
