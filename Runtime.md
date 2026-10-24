@@ -1,6 +1,6 @@
 # 服务器配置
 
-本文适用于 MarkBridge **3.0.0 正式稳定版**，供站点管理员使用。普通作者无需执行这些命令；插件安装入口见[安装与升级](https://github.com/wzf2000/MarkBridge/wiki/Installation)。
+本文适用于 MarkBridge **3.0.1 正式稳定版**，供站点管理员使用。普通作者无需执行这些命令；插件安装入口见[安装与升级](https://github.com/wzf2000/MarkBridge/wiki/Installation)。
 
 ## 后端选择与诊断
 
@@ -22,7 +22,7 @@ Node 路径始终先取 `MARKBRIDGE_RUNTIME` 常量，再取新对象的 `runtim
 define('MARKBRIDGE_CONVERTER_BACKEND', 'php');
 ```
 
-也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/VALIDATION.md)。
+也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/0995488a7a63470e475cafbe45f985f30afb4a26/docs/VALIDATION.md)。
 
 PHP 的源、规范源与区块分别最多 256 KiB，节点最多 10,000、深度最多 32。危险链接、重复 HTML 属性、可能丢失替代文字的图片与不支持结构拒绝，不降级或自动切换。仅明确的完整历史表示可恢复原快照；编辑后的区块仍必须独立反转。当前文章通过不等于所有旧修订、raw HTML 和第三方区块都兼容。
 
@@ -32,9 +32,11 @@ PHP 的源、规范源与区块分别最多 256 KiB，节点最多 10,000、深�
 
 - Linux；PHP 8.2+，启用 DOM、JSON、`proc_open`。
 - WordPress 7.1。当前最小验收基于此版本；未声明更早版本兼容。
-- Node.js 24 LTS（24.15.0+）、npm、Python、WP-CLI。
+- 稳定版 Node.js >=24.22.1、npm、Python、WP-CLI；构建与 CI 固定使用 24.22.1。
 - `/usr/bin/bwrap`（bubblewrap）、`/usr/bin/timeout`；服务器允许非特权用户使用所需命名空间。
 - PHP-FPM 用户能读取私有运行环境；CLI 与 PHP 使用相同临时目录，均能读取运行环境和共享转换锁；锁不包含数据，以只读文件描述符执行 Linux flock，源文件不必开放给 Web 用户。
+
+准备脚本与 PHP 诊断使用同一口径：`node --version` 须为完整的 `vMAJOR.MINOR.PATCH`，达到 24.22.1，且运行时清单中的版本与实际输出逐字相同；缺失、预发行、损坏或不匹配的版本明确拒绝。`>=` 保留未来主版本准入，不代表这些版本已经兼容验收。
 
 共享主机、Windows 和禁用进程创建的 PHP 环境没有经过验证。
 
@@ -127,4 +129,4 @@ MARKBRIDGE_TEST_RUNTIME=/srv/markbridge-runtime-v1 npm test
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/RUNTIME.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/0995488a7a63470e475cafbe45f985f30afb4a26/docs/RUNTIME.md)

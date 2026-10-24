@@ -29,7 +29,7 @@
 
 在 WordPress 后台进入 **文章 → 新建文章**，点击编辑器顶部的 **导入 Markdown**。
 
-![新建文章页面顶部的“导入 Markdown”入口](https://raw.githubusercontent.com/wzf2000/MarkBridge/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/assets/user-guide/01-new-post.png)
+![新建文章页面顶部的“导入 Markdown”入口](https://raw.githubusercontent.com/wzf2000/MarkBridge/0995488a7a63470e475cafbe45f985f30afb4a26/docs/assets/user-guide/01-new-post.png)
 
 请在空白的新文章上导入。如果你已经输入标题或正文，入口会提示先保存或清空内容；可以先保存已有草稿，再另开一篇空白文章。
 
@@ -37,7 +37,7 @@
 
 管理员也可从 **设置 → MarkBridge** 的概览进入新建文章或上传 Markdown；源码字号与公式、代码阅读显示的调整见[安装与配置](https://github.com/wzf2000/MarkBridge/wiki/Installation#调整显示与查看帮助)。普通作者无需进入管理员配置页。
 
-![工具菜单中的 Markdown 编辑桥及“上传新文档”按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/assets/user-guide/05-tools-entry.png)
+![工具菜单中的 Markdown 编辑桥及“上传新文档”按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/0995488a7a63470e475cafbe45f985f30afb4a26/docs/assets/user-guide/05-tools-entry.png)
 
 ## 3. 选择文件，填写文章信息
 
@@ -53,7 +53,7 @@
 
 文档 ID 必须为 3–64 个字符，以英文字母开头，其余只能用英文字母、数字、下划线或连字符。每篇新文档使用不同 ID；已使用的 ID 不能用来新建第二篇文章。已有文章的 ID 保持不变，修改请打开原文章。
 
-![导入窗口中的标题、稳定文档 ID、草稿状态和已读取的 Markdown](https://raw.githubusercontent.com/wzf2000/MarkBridge/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/assets/user-guide/02-import-dialog.png)
+![导入窗口中的标题、稳定文档 ID、草稿状态和已读取的 Markdown](https://raw.githubusercontent.com/wzf2000/MarkBridge/0995488a7a63470e475cafbe45f985f30afb4a26/docs/assets/user-guide/02-import-dialog.png)
 
 示例中的 `# 我的第一篇 Markdown 文章` 会保留为正文一级标题。如果不希望页面上文章标题与正文标题重复，可以在原文框中删除这一行；上面的 **标题** 字段仍需填写。
 
@@ -63,7 +63,7 @@
 
 点击 **查看差异与预览**。等待“校验通过；目标状态：草稿”提示，检查下方的 **修改差异** 和 **内置内容预览**。新文章的差异会显示新增内容。
 
-![校验通过后的修改差异、内容预览和“确认保存草稿”按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/assets/user-guide/03-preview.png)
+![校验通过后的修改差异、内容预览和“确认保存草稿”按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/0995488a7a63470e475cafbe45f985f30afb4a26/docs/assets/user-guide/03-preview.png)
 
 确认内容正确后，点击 **确认保存草稿**。只有这一步才保存文章；“文件已读取”或“校验通过”都不表示文章已经保存。
 
@@ -75,7 +75,7 @@
 
 导入后的标题、段落和列表会显示为区块。你可以像编辑普通 WordPress 文章一样调整正文，然后点击 **保存草稿**。
 
-![导入后进入 WordPress 区块编辑器，正文已转换为区块](https://raw.githubusercontent.com/wzf2000/MarkBridge/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/assets/user-guide/04-block-editor.png)
+![导入后进入 WordPress 区块编辑器，正文已转换为区块](https://raw.githubusercontent.com/wzf2000/MarkBridge/0995488a7a63470e475cafbe45f985f30afb4a26/docs/assets/user-guide/04-block-editor.png)
 
 需要修改 Markdown 时，使用编辑器底部的 **Markdown 编辑 / 上传**。在窗口中修改原文，或选择新版文件，然后 **查看差异与预览 → 确认保存草稿**。
 
@@ -97,4 +97,4 @@
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/6d67c831cf14e1bdd6cf86f00705a990404644c3/docs/GETTING-STARTED.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/0995488a7a63470e475cafbe45f985f30afb4a26/docs/GETTING-STARTED.md)

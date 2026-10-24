@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "source_sha": "6d67c831cf14e1bdd6cf86f00705a990404644c3",
+  "source_sha": "0995488a7a63470e475cafbe45f985f30afb4a26",
   "files": {
-    "Getting-Started.md": "116dd02cde5e4b27110619e6a927cabe6e91070df63249bdf934c2476f0d6219",
-    "Installation.md": "2ec31c4d4c6bb19a1e66c9a4f19c5b7f83c5383b9670a8d60582445be362d953",
-    "Usage.md": "e722a41cb5cdc3eca29ac5d17c4fa6f5abf3d4c3a949ce7a651cfc85faf390e9",
-    "Teaching.md": "4f59fc7c8a91156166814751574f3b077c951b0c315ba9640460dea62fb60ffd",
-    "Troubleshooting.md": "c59296dfdf1c14bf455db8fda3f788ff1b19e635d8ec14a69df07352238d25cf",
-    "Emoji-Packs.md": "57af64d9b6b9bc38b44fd2667ecf83d2810398f4361b9193a2682fbd6c96a3e6",
-    "Runtime.md": "f04df22c9654cfddcf0bb747fd8fecd32e9e3764c9d8bbf9fd1b693d8150b390",
-    "Changelog.md": "eeeee036c0a79114b3ed38b4f17ee21b84cbd3cfb38ceedf5eedc5d3b8d7a80c",
-    "Home.md": "33085a83f880f0d2fa3f4234c6ee3a6c7d84bdab8897dd3c249ff63099b2e329",
+    "Getting-Started.md": "7c622fc7d759a69510bf8a5553897db7e3b122dc922525ca4580268def5eb5e5",
+    "Installation.md": "11ab890a09d34c879b611ee22e168f22442e181aac9765cb35743ab3166fb2a6",
+    "Usage.md": "908cec6f55439a83bd2dadc49e2aeaf38649add20cf7482732358bce411137eb",
+    "Teaching.md": "daa138072042727e7f37bfce4bc9e16f61cfa50dcc0f443440055e07d0fd70c3",
+    "Troubleshooting.md": "065deaf750684d4d9e9bfcda43fde9daecc276c728ed9de9d4b7a41fc20ab666",
+    "Emoji-Packs.md": "e3af7c9170723dae9ee814b4b8bfe1bb6da25da1290e472d48b84d284721e75a",
+    "Runtime.md": "2da04575783a60f536e43d52c314ca5e2dcbe9d4f9ced5f90e1c8fdfb503c22c",
+    "Changelog.md": "80c89938ae66bcaeccaa242fb21154deba2a58bafbad336f411d85e13286ed90",
+    "Home.md": "23d764f5d5517e036db04438e47323bbc0fc873286a0f37aac60449fe6b11393",
     "_Sidebar.md": "27d032a39077d6f4502c2d62c4436d832b292b3977d99697cd465fb1accb2496"
   }
 }
