@@ -136,4 +136,4 @@ Node 不是后台自动安装的组件。管理员需先准备匹配版本的私
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/10f294fa2fb8b5db0bd7d39b4f4ab27bdc03c144/docs/TROUBLESHOOTING.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/59662b4d58fda417152dbc634d5a07ade138e92a/docs/TROUBLESHOOTING.md)
