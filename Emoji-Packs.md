@@ -60,4 +60,4 @@ python3 scripts/example_emoji_pack.py /tmp/synthetic-smile.zip
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/cddecbc46658f8fca7c58c75ec18a47cf039cc8c/docs/EMOJI-PACKS.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/971c41bf498d10bb23f1ff1099c788beaad68612/docs/EMOJI-PACKS.md)
