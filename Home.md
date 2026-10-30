@@ -2,7 +2,7 @@
 
 用 Markdown 写作，也能在 WordPress 可视化编辑器中继续修改。保存时，MarkBridge 会一起保存 Markdown 原文和对应区块。
 
-**适用版本：MarkBridge 3.8.0。** 本手册介绍该版本的安装、写作和维护方法。历史变化见更新记录；手册随 main 更新，若安装较旧版本，请阅读该 Release 对应的文档。
+**适用版本：MarkBridge 3.10.0。** 本手册介绍该版本的安装、写作和维护方法。历史变化见更新记录；手册随 main 更新，若安装较旧版本，请阅读该 Release 对应的文档。
 
 ## 从哪里开始
 
@@ -37,6 +37,6 @@
 
 - [更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)
 
-[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/fd7969f833a931ddfe0dd18b1da565163b73a645/docs/VALIDATION.md)
+[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/571886ad999fc02bd4cae83ae8933d0aeb574896/docs/VALIDATION.md)
 
-文档由仓库同步；[对应源码 `fd7969f833a9`](https://github.com/wzf2000/MarkBridge/tree/fd7969f833a931ddfe0dd18b1da565163b73a645)。
+文档由仓库同步；[对应源码 `571886ad999f`](https://github.com/wzf2000/MarkBridge/tree/571886ad999fc02bd4cae83ae8933d0aeb574896)。
