@@ -13,7 +13,7 @@
 | 账号      | 可以安装、启用插件的管理员                                |
 | 内容范围  | 受支持的 Markdown／区块；源、规范源及区块分别最多 256 KiB |
 
-基础 PHP 转换不要求 Node、npm、Python、Composer、Linux 沙箱或 `proc_open`；依赖已随插件 ZIP 提供。仓库 CI 定义 PHP 8.2／8.3／8.4／8.5 矩阵；矩阵配置不等于本候选已在所有版本或主机实测通过，具体结果见[验证文档](https://github.com/wzf2000/MarkBridge/blob/77238b9e3502ccab03d915bd5937d3e68badc167/docs/VALIDATION.md)。完整 WordPress 保存、共享主机、Windows 和主题／第三方插件组合仍有范围限制。当前未上架 WordPress.org 插件目录。
+基础 PHP 转换不要求 Node、npm、Python、Composer、Linux 沙箱或 `proc_open`；依赖已随插件 ZIP 提供。仓库 CI 定义 PHP 8.2／8.3／8.4／8.5 矩阵；矩阵配置不等于本候选已在所有版本或主机实测通过，具体结果见[验证文档](https://github.com/wzf2000/MarkBridge/blob/8324581006784d65aeaadba05d0fcb9cad4daaa3/docs/VALIDATION.md)。完整 WordPress 保存、共享主机、Windows 和主题／第三方插件组合仍有范围限制。当前未上架 WordPress.org 插件目录。
 
 ## 1. 下载插件安装包
 
@@ -74,4 +74,4 @@ GitHub 自动生成的 **Source code (zip)**／**Source code (tar.gz)** 是开�
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/77238b9e3502ccab03d915bd5937d3e68badc167/docs/INSTALL.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/8324581006784d65aeaadba05d0fcb9cad4daaa3/docs/INSTALL.md)
