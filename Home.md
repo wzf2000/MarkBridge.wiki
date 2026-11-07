@@ -37,6 +37,6 @@
 
 - [更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)
 
-[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/5786e0b5e503c7aac48a207c251fb3a647c2d987/docs/VALIDATION.md)
+[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/VALIDATION.md)
 
-文档由仓库同步；[对应源码 `5786e0b5e503`](https://github.com/wzf2000/MarkBridge/tree/5786e0b5e503c7aac48a207c251fb3a647c2d987)。
+文档由仓库同步；[对应源码 `d501797e2b61`](https://github.com/wzf2000/MarkBridge/tree/d501797e2b61157cb7bfea6da4cec43162b56797)。
