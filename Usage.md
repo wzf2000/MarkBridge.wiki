@@ -2,11 +2,11 @@
 
 本文适用于 MarkBridge **3.1.0-rc.2 候选**。先学习已有文章的日常保存，再按需要使用公式、任务列表和脚注；最后介绍冲突处理与历史恢复。第一次创建文章请先看带截图的[快速开始](https://github.com/wzf2000/MarkBridge/wiki/Getting-Started)，遇到错误请查[常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting)，版本变化见[更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)。
 
-需要组织长文时继续阅读[教学内容](https://github.com/wzf2000/MarkBridge/wiki/Teaching)；公式结构探索见[公式阅读](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/MATH-READING.md)，文献候选见[BibTeX 与文献](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/BIBTEX.md)，多篇编排和离线出版见[文集](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/COLLECTIONS.md)。可选扩展的能力与精确版本见[扩展说明](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/TEACHING-EXTENSIONS.md)。
+需要组织长文时继续阅读[教学内容](https://github.com/wzf2000/MarkBridge/wiki/Teaching)；公式结构探索见[公式阅读](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/MATH-READING.md)，文献候选见[BibTeX 与文献](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/BIBTEX.md)，多篇编排和离线出版见[文集](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/COLLECTIONS.md)。可选扩展的能力与精确版本见[扩展说明](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/TEACHING-EXTENSIONS.md)。
 
 ## 编辑长文与复杂内容
 
-源码搜索、字节保留替换、定位与并排预览见[长文编辑](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/SOURCE-NAVIGATION.md)。受信教学组件提供参数表单与高级 JSON，修改后明确应用或放弃；节点图的可视化编辑由独立扩展提供。所有修改仍走相同的差异预览、配对保存与修订流程。
+源码搜索、字节保留替换、定位与并排预览见[长文编辑](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/SOURCE-NAVIGATION.md)。受信教学组件提供参数表单与高级 JSON，修改后明确应用或放弃；节点图的可视化编辑由独立扩展提供。所有修改仍走相同的差异预览、配对保存与修订流程。
 
 ## 选择本次编辑方式
 
@@ -28,7 +28,7 @@
 3. 点击 WordPress 的 **保存草稿／更新／发布**，等待成功提示。
 4. 需要核对原文时，打开底部 **Markdown 编辑 / 上传**；需要核对页面时，使用 WordPress 预览或 **查看文章**。
 
-![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/d501797e2b61157cb7bfea6da4cec43162b56797/docs/assets/user-guide/04-block-editor.png)
+![导入后的 WordPress 区块编辑器，可继续调整正文并保存](https://raw.githubusercontent.com/wzf2000/MarkBridge/8afb31ce55af672619b45925754bd35eadeae952/docs/assets/user-guide/04-block-editor.png)
 
 普通 Markdown 托管文章使用原生按钮保存时，服务器把区块转换回 Markdown，验证可安全往返后，将两份正文和本次原生字段修改一起保存。底部 **查看差异** 是可选检查入口；导出、历史恢复和转换检查位于 **更多**。后台自动保存仍关闭，请主动保存。
 
@@ -45,7 +45,7 @@
 3. 点击 **查看差异与预览**，校验后会显示正文预览；通过窗口顶部 **源稿与差异** 和 **正文预览** 切换，核对新增、删除和排版结果。
 4. 确认后点击对应的 **确认保存草稿／确认提交审核／确认公开发布／确认私密发布**。
 
-![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/d501797e2b61157cb7bfea6da4cec43162b56797/docs/assets/user-guide/03-preview.png)
+![编辑桥显示修改差异、内容预览和确认保存按钮](https://raw.githubusercontent.com/wzf2000/MarkBridge/8afb31ce55af672619b45925754bd35eadeae952/docs/assets/user-guide/03-preview.png)
 
 图中为首次导入示例，当前界面的按钮位置可能不同；已有文章会比较当前已保存内容与本次候选。窗口底部持续提供状态与确认按钮，未通过预览不能保存。没有元数据提案时，相关高级区域默认折叠。上传、预览均不会保存；预览后再改标题、正文或状态，需要重新预览。重新上传会替换窗口中的候选正文，保存前请检查差异；不要通过 **上传新文档** 重建同一篇文章。
 
@@ -86,7 +86,7 @@
 
 MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按钮；它们继续保留原生区块身份。详情标题使用单行纯文字，内部可放已有支持的段落、列表、公式、代码和图片。按钮文字支持有限文字格式，自定义样式、互斥详情分组和动作按钮超出往返范围时会拒绝保存。
 
-安装兼容的受信静态扩展后，也可以插入其登记区块。参数 JSON 是候选输入，须明确应用或撤销；无效或未应用输入会阻止保存。缺包或版本不符保留已有配置与内容，提示先恢复兼容扩展，不能自动删除区块。Markdown 表达和具体限制见[原生区块与静态适配接口](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/BLOCK-ADAPTERS.md)。实际验收范围见[验证说明](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/VALIDATION.md)。
+安装兼容的受信静态扩展后，也可以插入其登记区块。参数 JSON 是候选输入，须明确应用或撤销；无效或未应用输入会阻止保存。缺包或版本不符保留已有配置与内容，提示先恢复兼容扩展，不能自动删除区块。Markdown 表达和具体限制见[原生区块与静态适配接口](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/BLOCK-ADAPTERS.md)。实际验收范围见[验证说明](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/VALIDATION.md)。
 
 ## 公式
 
@@ -98,7 +98,7 @@ MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按�
 2. 修改源码，选择 **应用公式**；取消或 Esc 保留原值。
 3. 使用文章保存按钮保存。文件来源文章仍需预览并确认写回。
 
-![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/d501797e2b61157cb7bfea6da4cec43162b56797/docs/assets/user-guide/06-inline-math.png)
+![行内公式的 TeX 输入框与排版预览](https://raw.githubusercontent.com/wzf2000/MarkBridge/8afb31ce55af672619b45925754bd35eadeae952/docs/assets/user-guide/06-inline-math.png)
 
 保存成功后，排版公式与 Markdown 中的 TeX 一起保存。
 
@@ -167,7 +167,7 @@ MarkBridge 支持 WordPress 原生详情区块，以及按钮组内的链接按�
 - [x] 完成草稿
 ```
 
-![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/d501797e2b61157cb7bfea6da4cec43162b56797/docs/assets/user-guide/07-task-footnotes.png)
+![后台的任务列表与脚注内容示例](https://raw.githubusercontent.com/wzf2000/MarkBridge/8afb31ce55af672619b45925754bd35eadeae952/docs/assets/user-guide/07-task-footnotes.png)
 
 保存后，Markdown 与区块会保留任务状态。读者能在前台看到完成状态，复选框只读；更改任务请回后台编辑。
 
@@ -244,7 +244,7 @@ MarkBridge 提供折叠内容、单篇阶段阅读与正文代码对照。先写
 
 最多保留 8 条、合计 1 MiB，每条完整 JSON 不超过 256 KiB，7 天到期。容量不足、网络校验失败或服务器版本变化时不会冒称备份成功，可用 **下载当前未保存候选** 先保留。登录校验过期时暂停恢复，刷新或重新登录后重新校验；实际权限撤销会拒绝目标文章的恢复。缺少可靠多标签存储锁的浏览器停用此功能，正常编辑仍可使用。
 
-成功保存后只清理已保存的本标签候选，保存期间继续输入的内容仍须保留。普通新文章采用 WordPress 原生保存后仍是普通文章；如要把剩余本地候选导入 MarkBridge，确认会创建新的托管草稿。点击 **清除此账号的本地候选** 会清除并停用这个账号的本地记录；隐私模式、浏览器清理和到期均可能移除它们。实际支持范围和验收边界见[验证说明](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/VALIDATION.md)。
+成功保存后只清理已保存的本标签候选，保存期间继续输入的内容仍须保留。普通新文章采用 WordPress 原生保存后仍是普通文章；如要把剩余本地候选导入 MarkBridge，确认会创建新的托管草稿。点击 **清除此账号的本地候选** 会清除并停用这个账号的本地记录；隐私模式、浏览器清理和到期均可能移除它们。实际支持范围和验收边界见[验证说明](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/VALIDATION.md)。
 
 ## Markdown 头部元数据
 
@@ -307,7 +307,7 @@ lesson.zip
 
 - **Markdown**：保留原始文本字节、换行和已有 Front Matter，不另填入当前文章设置。无需 ZIP 扩展或服务器文件来源权限。
 - **ZIP**：包含 `document.md`、可验证的关联图片和版本化的 `markbridge-export.json` 清单。正文中实际使用、直属于本篇文章的本地图片会替换为包内地址；代码与普通链接保持原样。清单包含标题、摘要、slug 与分类／标签 slug，作为可携带的信息，不会在重新导入时自动更改文章设置。
-- **静态 HTML**：生成可离线阅读的单文件，嵌入已核验的本篇本地图片、公式字体与数学语义。外部或无法核验的图片会在准备时拒绝，不联网抓取。所有阶段、折叠、证明和代码语言版本完整保留，交互演示仅含作者静态 fallback。公式处理失败、取消或超过预算时不下载不完整文件。详见[静态导出合同](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/STATIC-EXPORT.md)。
+- **静态 HTML**：生成可离线阅读的单文件，嵌入已核验的本篇本地图片、公式字体与数学语义。外部或无法核验的图片会在准备时拒绝，不联网抓取。所有阶段、折叠、证明和代码语言版本完整保留，交互演示仅含作者静态 fallback。公式处理失败、取消或超过预算时不下载不完整文件。详见[静态导出合同](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/STATIC-EXPORT.md)。
 
 Markdown／ZIP 中未关联的图片、其他文章的附件或外部图片保留原 URL，并在清单中提示；静态 HTML 则在准备时拒绝这些图片。服务器不抓取外部 URL，也不搜索媒体目录。图片引用使用共享定义时，ZIP 中相应的图片引用会展开为行内图片，普通链接和原定义保留。原始文章和源文件不会因此修改。文件来源文章导出 WordPress 已保存的配对副本，不读取或打包服务器源文件、绑定路径和私有映射。
 
@@ -360,7 +360,7 @@ ZIP 使用与资源导入相同的图片类型及容量边界：最多 32 张受
 
 选中文献区块后，在侧栏修改条目。原六字段格式保持原样；选择“准备文献 v2 候选”后可填写文献类型、明确的人名字段或机构、出版日期、刊物、卷期页与标识符，并选择作者—年份或数字编号样式。旧作者字符串按原文保留，不自动拆分姓氏。修改只进入候选，须“应用文献编辑”后再正常保存；可放弃候选，原生撤销可退回应用前。
 
-“导入 CSL-JSON”先预览支持的有限字段、将丢失的字段和引用键映射。明确确认损失和键变换后才可采用；重复键不能覆盖旧条目，替换不能删除已引用的键。采用后仍须应用文献编辑及正式保存。“下载 CSL-JSON 子集”只导出支持的字段，不保证保留原文件的全部元数据。此流程不联网查询 DOI，也不自动更新文章。[完整格式与限制](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/TECHNICAL-WRITING.md#bibliography-v2-and-bounded-csl-json)。
+“导入 CSL-JSON”先预览支持的有限字段、将丢失的字段和引用键映射。明确确认损失和键变换后才可采用；重复键不能覆盖旧条目，替换不能删除已引用的键。采用后仍须应用文献编辑及正式保存。“下载 CSL-JSON 子集”只导出支持的字段，不保证保留原文件的全部元数据。此流程不联网查询 DOI，也不自动更新文章。[完整格式与限制](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/TECHNICAL-WRITING.md#bibliography-v2-and-bounded-csl-json)。
 
 ## 内容导航、检查、样板与粘贴
 
@@ -376,7 +376,7 @@ WordPress 原生样板入口的“技术写作”分类提供技术教程、论�
 
 ## 文集编排与快照
 
-从 **工具 → Markdown 编辑桥 → 文集** 选择已保存文章并排序，保存引用配置，再检查范围、准备和确认下载。配置不是第二正文，本期 ZIP 是固定出版快照而非完整网站。预算、私人范围与失效处理见[文集与不可变快照](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/COLLECTIONS.md)。
+从 **工具 → Markdown 编辑桥 → 文集** 选择已保存文章并排序，保存引用配置，再检查范围、准备和确认下载。配置不是第二正文，本期 ZIP 是固定出版快照而非完整网站。预算、私人范围与失效处理见[文集与不可变快照](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/COLLECTIONS.md)。
 
 ## 阅读呈现与组件目录
 
@@ -394,4 +394,4 @@ WordPress 原生样板入口的“技术写作”分类提供技术教程、论�
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/d501797e2b61157cb7bfea6da4cec43162b56797/docs/USAGE.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/8afb31ce55af672619b45925754bd35eadeae952/docs/USAGE.md)
