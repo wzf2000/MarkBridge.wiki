@@ -13,7 +13,9 @@
 | 找不到按钮、无法保存或遇到冲突 | [常见问题](https://github.com/wzf2000/MarkBridge/wiki/Troubleshooting) |
 | 在自己的站点安装或升级 | [安装与升级](https://github.com/wzf2000/MarkBridge/wiki/Installation) |
 
-作者无需构建插件或管理服务器。管理员可上传正式发行 ZIP 安装插件，但当前版本还需要单独配置 Linux 转换运行环境；尚不是仅上传 ZIP 就完成的安装。
+作者可直接在 WordPress 后台写作。管理员安装前请核对 WordPress 版本和 PHP 扩展。新安装默认使用包内 PHP 转换器，启用插件后可在 **设置 → MarkBridge** 查看诊断结果。
+
+升级会保留原有转换方案。使用 Node 的站点还需检查[Node 运行环境](https://github.com/wzf2000/MarkBridge/wiki/Runtime)与目标版本是否匹配。
 
 ## 手册目录
 
@@ -37,6 +39,6 @@
 
 - [更新记录](https://github.com/wzf2000/MarkBridge/wiki/Changelog)
 
-[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/VALIDATION.md)
+[下载插件](https://github.com/wzf2000/MarkBridge/releases) · [验证范围](https://github.com/wzf2000/MarkBridge/blob/f72e8bc40c7fe0f710e20bbb846df51fa8be3475/docs/VALIDATION.md)
 
-文档由仓库同步；[对应源码 `8d62cb4eed74`](https://github.com/wzf2000/MarkBridge/tree/8d62cb4eed747389596c915a60f60b783545aef1)。
+文档由仓库同步；[对应源码 `f72e8bc40c7f`](https://github.com/wzf2000/MarkBridge/tree/f72e8bc40c7fe0f710e20bbb846df51fa8be3475)。

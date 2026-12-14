@@ -22,7 +22,7 @@ Node 路径始终先取 `MARKBRIDGE_RUNTIME` 常量，再取新对象的 `runtim
 define('MARKBRIDGE_CONVERTER_BACKEND', 'php');
 ```
 
-也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/VALIDATION.md)。
+也可使用 `'node'`。后台不能覆盖该常量，无需为了普通后台选择而添加常量。诊断概览显示实际生效引擎；失败候选的诊断另列，不代表旧引擎的健康状态。切换后先用隔离草稿检查保存、重开、修订与来源流程。PHP 和 Node 后续同步维护共同支持的转换与保存契约，明确拒绝差异见[验证说明](https://github.com/wzf2000/MarkBridge/blob/f72e8bc40c7fe0f710e20bbb846df51fa8be3475/docs/VALIDATION.md)。
 
 PHP 的源、规范源与区块分别最多 256 KiB，节点最多 10,000、深度最多 32。危险链接、重复 HTML 属性、可能丢失替代文字的图片与不支持结构拒绝，不降级或自动切换。仅明确的完整历史表示可恢复原快照；编辑后的区块仍必须独立反转。当前文章通过不等于所有旧修订、raw HTML 和第三方区块都兼容。
 
@@ -101,7 +101,7 @@ MARKBRIDGE_TEST_RUNTIME=/srv/markbridge-runtime-v1 npm test
 
 文件来源的 CLI 写入入口是 `mbb_sync_write()`，它要求文章已被明确迁移并绑定源文件路径哈希。调用方继续负责来源白名单、同步映射、远端修改冲突检查、备份与回退。CLI 同步不依赖网页写回目标；保存锁内会再次核验绑定路径、文件内容与文章指纹。网页写回仍需独立配置受信目标并通过权限与双端指纹校验。
 
-文件来源组件的阅读与运行核验使用独立的 `mbb_source_read_target` 过滤器：站点从私有映射返回已绑定的可读文件即可，不要求 Web 用户可写。插件核验真实路径绑定与源字节，源内容须与文章已保存 Markdown 一致。新过滤器返回 `null` 时才兼容旧 `mbb_source_write_target` 映射；显式拒绝不会回退。网页写回仍须通过原写目标、权限与双端指纹检查；只读映射不会开启后台编辑。接口与拒绝语义见 [SDK](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/SDK.md#read-only-file-source-integration)。
+文件来源组件的阅读与运行核验使用独立的 `mbb_source_read_target` 过滤器：站点从私有映射返回已绑定的可读文件即可，不要求 Web 用户可写。插件核验真实路径绑定与源字节，源内容须与文章已保存 Markdown 一致。新过滤器返回 `null` 时才兼容旧 `mbb_source_write_target` 映射；显式拒绝不会回退。网页写回仍须通过原写目标、权限与双端指纹检查；只读映射不会开启后台编辑。接口与拒绝语义见 [SDK](https://github.com/wzf2000/MarkBridge/blob/f72e8bc40c7fe0f710e20bbb846df51fa8be3475/docs/SDK.md#read-only-file-source-integration)。
 
 1.0.3 修正了引用中独占行 `$$` 的解析。该版本必须配套重建转换运行环境。已有文章若保存过错误的引用公式区块，应先备份并检查版本指纹，再从原 Markdown 重新导入或通过受信同步入口重新生成配对正文；升级不会自动改写文章。不要直接删除公式中的 `>`，它可能是合法的比较符。主题或独立阅读样式也应将 `pre.wp-block-mbb-math` 排除在普通代码块背景、边框及内边距规则之外。
 
@@ -131,4 +131,4 @@ MARKBRIDGE_TEST_RUNTIME=/srv/markbridge-runtime-v1 npm test
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/RUNTIME.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/f72e8bc40c7fe0f710e20bbb846df51fa8be3475/docs/RUNTIME.md)
