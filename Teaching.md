@@ -1,8 +1,8 @@
 # 教学内容
 
-本文面向作者；扩展开发者另见[教学扩展接口](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/TEACHING-EXTENSIONS.md)。本文适用于MarkBridge 3.0.1 正式稳定版，具体兼容边界见扩展接口。Markdown 与可视化编辑器仍维护同一份配对正文，阅读进度、播放状态和运行结果不写回文章。
+本文面向作者；扩展开发者另见[教学扩展接口](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/TEACHING-EXTENSIONS.md)。本文适用于MarkBridge 3.0.1 正式稳定版，具体兼容边界见扩展接口。Markdown 与可视化编辑器仍维护同一份配对正文，阅读进度、播放状态和运行结果不写回文章。
 
-安装可选扩展后，可使用自测、固定算法、共享步骤回放、Mermaid 图示及小数据科研组件；从[扩展说明](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/TEACHING-EXTENSIONS.md)按目标选择类型。相同类型可复用于不同题目，旧文章仍绑定原精确版本；安装扩展不会自动改写已有课程。
+安装可选扩展后，可使用自测、固定算法、共享步骤回放、Mermaid 图示及小数据科研组件；从[扩展说明](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/TEACHING-EXTENSIONS.md)按目标选择类型。相同类型可复用于不同题目，旧文章仍绑定原精确版本；安装扩展不会自动改写已有课程。
 
 ## 先组织题意与解释
 
@@ -80,7 +80,7 @@ if (index < array.length) {
 
 ## 切换同一题目的不同代码版本
 
-实际验收方法和范围见[验证范围](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/VALIDATION.md)。在区块插入器选择“多语言代码页签”，分别添加各版本的语言、可选标题与原代码。可以使用不同程序语言，也可以用同语言的两个实现；标题为空时使用语言名称或“代码”。这与前面的左右代码差异对照是不同用途，页签不会判断算法等价，也不会执行代码。
+实际验收方法和范围见[验证范围](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/VALIDATION.md)。在区块插入器选择“多语言代码页签”，分别添加各版本的语言、可选标题与原代码。可以使用不同程序语言，也可以用同语言的两个实现；标题为空时使用语言名称或“代码”。这与前面的左右代码差异对照是不同用途，页签不会判断算法等价，也不会执行代码。
 
 作者可添加、删除、调整顺序并明确选择默认版本。删除默认版本前须先选择另一个默认；只剩一版时删除整个代码组。组和各版本的稳定 ID 要在文章内唯一，改标题或移动顺序时保留 ID。使用“复制代码组”会生成全部新 ID；核心编辑器直接重复组可能仍保留原 ID，保存时会明确拒绝冲突。
 
@@ -151,14 +151,14 @@ JSON 与围栏的顺序一一对应；不要在组内增加解释段落，解释
 
 主题可在固定或吸附顶栏上添加 `data-mbb-teaching-sticky-obstruction`，插件会与 WordPress 管理栏一起测量当前顶部遮挡。也可在文章容器设置 `--mbb-teaching-sticky-offset`（CSS 长度，表示顶部总留白）；实际偏移取此值与测量值的较大者。`--mbb-teaching-sticky-background` 控制导航栏的不透明背景。插件按导航栏实际高度为组内锚点留白；主题若覆盖 `scroll-margin-top`，应保留 `--mbb-teaching-effective-offset` 和 `--mbb-teaching-controls-height` 的空间。导航栏祖先应避免 `overflow:auto/hidden/scroll`，可用 `overflow:clip` 限制横向溢出而不创建新的滚动容器。
 
-> [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage) · [工作原理](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/ARCHITECTURE.md) · [文档首页](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/index.md)
+> [编辑与发布](https://github.com/wzf2000/MarkBridge/wiki/Usage) · [工作原理](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/ARCHITECTURE.md) · [文档首页](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/index.md)
 
 ## 文章内课程工作台与自测
 
 在“内容导航与检查”选择“课程工作台”，查看阶段、活动和精确组件版本，定位原有部件。安装兼容教学扩展后可插入单选、排序和数值样板；重复插入分配不同 ID。题意、富文本选项、提示、反馈与完整解释仍按普通块编辑。组件检查器中的规则与角色映射先成为未应用候选，明确应用后一起进入原生撤销记录，最后正常保存文章。活动复制只改所复制集合内部的锚点／引用，外部目标保持。
 
-读者在题意与选项之后作答，可主动查看分层提示或完整解释；关闭预览即结束本次临时会话。正确反馈不等于课程完成，不记录成绩，公开答案也不保密。扩展缺失时静态正文继续可读；不能在缺扩展时改变判定关系。接口与预算见[教学扩展](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/TEACHING-EXTENSIONS.md)。
+读者在题意与选项之后作答，可主动查看分层提示或完整解释；关闭预览即结束本次临时会话。正确反馈不等于课程完成，不记录成绩，公开答案也不保密。扩展缺失时静态正文继续可读；不能在缺扩展时改变判定关系。接口与预算见[教学扩展](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/TEACHING-EXTENSIONS.md)。
 
 
 ---
-[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/3ca340c23919e9eff541feaed7978fb71a90e721/docs/TEACHING.md)
+[使用手册首页](https://github.com/wzf2000/MarkBridge/wiki) · [编辑本文](https://github.com/wzf2000/MarkBridge/blob/8d62cb4eed747389596c915a60f60b783545aef1/docs/TEACHING.md)
